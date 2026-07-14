@@ -1,0 +1,26 @@
+git clone <repository-url>
+cd basic-html-project
+git branch update-html
+git checkout update-html
+# Edit index.html
+git add index.html
+git commit -m "Added a new paragraph to index.html"
+git checkout main
+git merge update-html
+git log --oneline
+git push origin main
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Basic HTML Project</title>
+</head>
+<body>
+
+    <h1>Welcome to My HTML Project</h1>
+
+    <p>This is the original paragraph.</p>
+
+    <p>This paragraph was added while working on the update-html branch.</p>
+
+</body>
+</html>
